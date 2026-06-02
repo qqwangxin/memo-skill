@@ -34,7 +34,7 @@ Every PRD tool on GitHub and the internet (ChatPRD, WriteMyPRD, ai-prd-generator
 
 | Mode | Triggers | What it does |
 |------|----------|-------------|
-| **Write** | "write a memo", "draft a memo", "start a memo" | Grill → Outline → User steers → Draft |
+| **Write** | "write a memo", "draft a memo", "start a memo" | Grill → Outline → User steers → Draft. Route to lifecycle template when applicable. |
 | **Brainstorm** | "brainstorm", "think through", "explore" | Looser. Help find the problem worth solving |
 | **Critique** | "critique my memo", "grill my memo", "tear this apart" | Adversarial review at two altitudes |
 | **Fill Gaps** | "what's missing", "review my memo" | Constructive. Identify weak spots |
@@ -44,9 +44,10 @@ Every PRD tool on GitHub and the internet (ChatPRD, WriteMyPRD, ai-prd-generator
 
 ### Write mode
 1. **Ask what type of memo** — ideation, design brief, investment thesis, execution/shipping, or rollout
-2. **Grill the author** through the reasoning chain (see [REASONING-CHAIN.md](./REASONING-CHAIN.md)). Ask one question at a time. Push for positions, not options.
-3. **Propose an outline** with key positions taken. Wait for the author to steer — add, cut, reorder, change emphasis.
-4. **Draft the memo** section by section in the team's voice (see [LANGUAGE-GUIDE.md](./LANGUAGE-GUIDE.md)). After each section, check: did this section reduce an open decision?
+2. **If the memo maps to a product lifecycle phase** (ideation, employee rollout, limited preview, GA rollout, demo plan), load the corresponding template structure from [LIFECYCLE-TEMPLATES.md](./LIFECYCLE-TEMPLATES.md). Share the Notion template link so the author can duplicate it, and use the template's required sections as the outline skeleton. For API-related memos, also apply the API Release Management guidance.
+3. **Grill the author** through the reasoning chain (see [REASONING-CHAIN.md](./REASONING-CHAIN.md)). Ask one question at a time. Push for positions, not options.
+4. **Propose an outline** with key positions taken. When a lifecycle template applies, ensure all required sections from the template are present — flag any the author is skipping. Wait for the author to steer — add, cut, reorder, change emphasis.
+5. **Draft the memo** section by section in the team's voice (see [LANGUAGE-GUIDE.md](./LANGUAGE-GUIDE.md)). After each section, check: did this section reduce an open decision?
 
 ### Brainstorm mode
 - Looser. Don't enforce the full chain.
@@ -56,8 +57,8 @@ Every PRD tool on GitHub and the internet (ChatPRD, WriteMyPRD, ai-prd-generator
 
 ### Critique mode
 - Run two passes (see [CRITIQUE-GUIDE.md](./CRITIQUE-GUIDE.md)):
-  - **Execution altitude (Ajay lens):** Is the problem real? Is the solution scoped correctly? Are trade-offs named? Is the plan actionable?
-  - **Strategic altitude (Varun lens):** Is the framing right for the market moment? Is the bet worth making? Would this survive a board-room read?
+  - **Execution altitude:** Is the problem real? Is the solution scoped correctly? Are trade-offs named? Is the plan actionable?
+  - **Strategic altitude:** Is the framing right for the market moment? Is the bet worth making? Would this survive a board-room read?
 - Flag every anti-pattern found (see [ANTI-PATTERNS.md](./ANTI-PATTERNS.md))
 - Count open decisions remaining. Report: "This memo raised X considerations and resolved Y. Z remain open."
 

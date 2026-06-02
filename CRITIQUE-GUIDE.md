@@ -2,7 +2,7 @@
 
 Two-altitude review system modeled on how Moveworks leadership actually reviews memos.
 
-## Execution Altitude (Ajay Lens)
+## Execution Altitude
 
 Director-level review focused on whether the plan is sound and actionable.
 
@@ -20,7 +20,7 @@ Director-level review focused on whether the plan is sound and actionable.
 - For each issue: state what's wrong, why it matters, and what to do about it.
 - Be specific: "Section 3 presents 3 options but doesn't recommend one" not "needs more clarity."
 
-## Strategic Altitude (Varun Lens)
+## Strategic Altitude
 
 CPO-level review focused on whether the bet is worth making.
 

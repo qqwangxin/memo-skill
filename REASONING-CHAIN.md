@@ -138,10 +138,28 @@ The downstream "how do we ship this?" document.
 
 ## Rollout Memo
 
-The "how do we launch this safely?" document.
+The "how do we launch this safely?" document. There are three distinct rollout phases, each with its own Notion template — see [LIFECYCLE-TEMPLATES.md](./LIFECYCLE-TEMPLATES.md) for full section-by-section structure and Notion links.
 
-### Chain:
-1. **Product FAQ** — what is it, why are we rolling it out, what hasn't been implemented yet
-2. **Safety caveats** — mandatory rules, known limitations
-3. **Rollout FAQs** — goal, who gets access, what they'll do, success criteria, timeline
-4. **Stakeholder checklist** — who needs to review/approve (security, analytics, eng leadership)
+### Which rollout template?
+- **Employee Rollout** — internal validation, PM + ENG approvals only
+- **Limited Preview (Controlled Availability)** — external customers, includes enrollment FAQs, CS leadership approvals, demo env readiness
+- **GA Rollout** — handoff to GTM, includes academy/customer journey, internal education, documentation, demo assets
+
+### Chain (common to all rollout types):
+1. **Product FAQ** — what is it, why are we rolling it out, what capabilities are available at this phase
+2. **Known limitations** — what hasn't been implemented yet, sharp corners
+3. **Rollout FAQs** — goal, who gets access, what they'll do, success criteria, exit criteria, timeline, feedback collection, metrics
+4. **Compliance & ops checklist** — security, analytics, roadmap published, documentation updated
+5. **Stakeholder approvals** — who needs to review/approve (varies by phase: ENG leadership for ER, + CS/FDE for LP, + GTM go/no-go for GA)
+
+### Additional for Limited Preview:
+6. **Enrollment FAQs** — customer request process, selection criteria, access notification, success tactics
+7. **Demo environment** — SA leadership sign-off on demo availability
+
+### Additional for GA:
+6. **GTM enablement assets** — academy, internal education, documentation, demo
+7. **GA Go/No-Go** — review with AE, SE, CSE, CSM teams
+
+### For API rollouts, also apply:
+- API versioning guidance (alpha → beta → base) from [LIFECYCLE-TEMPLATES.md](./LIFECYCLE-TEMPLATES.md)
+- OAS spec, rate limits, load testing, status page requirements per phase
